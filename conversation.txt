@@ -1,0 +1,107 @@
+user1: hey, anybody online?
+user2: yep!
+user1: are you dev?
+user2: yeah, mostly discord stuff
+user1: nice, im trying to settle a debate lol
+user2: oh no here we go
+user1: best library setup for a discord selfbot. disnake +
+discord.py-self, easy
+user2: absolutely not, discord.js + discord.js-self-v1.13 clears
+user1: clears what?? the floor maybe
+user2: lmao at least js has a nicer ecosystem
+user1: disnake is clean tho, python is way less annoying to read
+user2: thats just personal preference mate
+user1: nah its objectively easier to maintain
+user2: you said objectively like 3 times and its still an opinion
+user1: because im right three times
+user2: bro discovered multiplication
+user1: ok but python syntax is readable even at 2am
+user2: and js is readable if you dont write it like a maniac
+user1: every js project turns into 40 packages and a headache
+user2: every python project has a requirements file from hell
+user1: thats called dependencies, welcome to software
+user2: dont act like npm has never saved your life
+user1: npm has also ruined my weekend
+user2: fair, npm can be dramatic
+user1: disnake feels more straightforward to me
+user2: discord.js docs are pretty solid tho
+user1: for normal bots, sure. selfbot libraries are a different mess
+user2: thats kinda my point, both are messy and unofficial
+user1: finally, one sensible sentence from you
+user2: dont get comfortable
+user1: discord.py-self has the python crowd behind it
+user2: and discord.js has a massive js crowd behind it
+user1: python crowd actually reads errors
+user2: js crowd reads errors too, we just pretend theyre suggestions
+user1: LMAO
+user2: see, ecosystem wins
+user1: one laugh doesnt make your argument better
+user2: neither does saying “python is clean” every five minutes
+user1: its a strong argument
+user2: its a slogan
+user1: what about typing and editor support
+user2: both languages have decent tooling, thats not a win
+user1: python type hints are nice
+user2: typescript is nice
+user1: we’re talking javascript tho
+user2: and you brought up type hints, let me have this
+user1: moving the goalposts now?
+user2: no, moving the furniture. your argument was blocking the doorway
+user1: that made no sense
+user2: sounded good in my head
+user1: anyway, disnake + discord.py-self is the combo i’d pick for
+reading code
+user2: discord.js + discord.js-self-v1.13 is what i’d pick if i already
+live in node
+user1: so you admit its based on what you know
+user2: obviously?? thats how preferences work
+user1: wow personal growth
+user2: dont screenshot this
+user1: still think python wins for quick prototypes
+user2: maybe for you. i can spin up a js project just as fast
+user1: and then spend an hour fixing package versions
+user2: and you spend an hour wondering why your virtual environment is
+haunted
+user1: my venv has never betrayed me
+user2: give it time
+user1: serious bit tho, selfbots are against Discord’s rules
+user2: yeah, and user account automation can get the account flagged or
+disabled
+user1: exactly. not worth risking an account just to prove a library
+point
+user2: especially when a normal bot account can do legit automation
+user1: plus official bot libraries have way better support
+user2: and you dont have to rely on random forks staying alive
+user1: so the safest setup is neither selfbot stack
+user2: look at us agreeing. disgusting
+user1: for regular bots i’d still choose python
+user2: and i’d still choose discord.js
+user1: disnake is comfy
+user2: discord.js is comfy
+user1: python is less noisy
+user2: js is more flexible
+user1: thats not even a technical comparison
+user2: neither is this argument anymore
+user1: fair enough lol
+user2: we should compare normal bot frameworks instead
+user1: now you’re just trying to escape
+user2: im trying to save this channel from another 3 hours of language
+war
+user1: too late, i made a spreadsheet
+user2: YOU MADE A SPREADSHEET??
+user1: columns for docs, maintenance, typing, community, and vibes
+user2: vibes is not a metric
+user1: its the most important metric
+user2: put “unhinged” in your spreadsheet for both of us
+user1: already did
+user2: send it then
+user1: nah, you havent earned spreadsheet access
+user2: gatekeeping cells is crazy
+user1: learn python and maybe i’ll consider it
+user2: learn javascript and maybe i’ll consider reading it
+user1: deal, but no selfbot code
+user2: agreed. normal bot projects only
+user1: finally a productive outcome
+user2: dont tell anyone, it’ll ruin our reputation
+user1: anyway, back to actual projects
+user2: agreed, normal bots only
